@@ -1,76 +1,103 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Happy Birthday Asna</title>
+<title>Happy Birthday Asna ❤️</title>
+
 <style>
 body {
-    margin: 0;
-    text-align: center;
-    font-family: Arial;
-    background: linear-gradient(135deg, #ff758c, #ff7eb3);
-    color: white;
-    overflow-x: hidden;
+  margin: 0;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  color: white;
+  overflow-x: hidden;
 }
 
 .container {
-    padding: 50px 20px;
+  padding: 40px 20px;
 }
 
 h1 {
-    font-size: 40px;
+  font-size: 40px;
 }
 
 .message {
-    max-width: 600px;
-    margin: auto;
-    font-size: 18px;
-    line-height: 1.6;
+  max-width: 600px;
+  margin: auto;
+  font-size: 18px;
+  line-height: 1.6;
 }
 
+.gallery {
+  margin-top: 30px;
+}
+
+.gallery img {
+  width: 80%;
+  max-width: 300px;
+  margin: 10px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Floating hearts */
 .heart {
-    position: fixed;
-    bottom: -10px;
-    font-size: 20px;
-    animation: float 6s linear infinite;
+  position: fixed;
+  bottom: -10px;
+  font-size: 20px;
+  animation: float 6s linear infinite;
 }
 
 @keyframes float {
-    0% { transform: translateY(0); opacity: 1; }
-    100% { transform: translateY(-100vh); opacity: 0; }
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-100vh); opacity: 0; }
 }
 </style>
 </head>
 
 <body>
 
+<!-- Jhol Background Music -->
+<iframe width="0" height="0"
+src="https://www.youtube.com/embed/LH4Y1ZUUx2g?autoplay=1&loop=1&playlist=LH4Y1ZUUx2g"
+frameborder="0"
+allow="autoplay">
+</iframe>
+
 <div class="container">
-    <h1>Happy Birthday Asna ❤️</h1>
-    <h3>From Yasee</h3>
 
-    <p class="message">
-    You came into my life quietly, but you became my peace, my strength, and my home.
+<h1>Happy Birthday Asna ❤️</h1>
 
-    When I was at my weakest, you stayed beside me and supported me without leaving.
+<div class="message">
+From Yasee<br><br>
 
-    Thank you for your love, your patience, and your beautiful heart.
+You came into my life quietly, but you became my peace, my strength, and my home.  
+When I was at my weakest, you stayed beside me and supported me without leaving.  
 
-    I’m truly lucky to have you.
+Thank you for your love, your patience, and your beautiful heart.  
+I’m truly lucky to have you in my life.  
 
-    Happy Birthday, my love.
+Forever yours,<br>
+Yasee ❤️
+</div>
 
-    Forever yours,  
-    Yasee ❤️
-    </p>
+<div class="gallery">
+  <img src="photo1.jpg.jpg">
+  <img src="photo2.jpg.jpg">
+  <img src="photo3.jpg.jpg">
+  <img src="photo4.jpg.jpg">
+</div>
+
 </div>
 
 <script>
 function createHeart() {
-    const heart = document.createElement("div");
-    heart.classList.add("heart");
-    heart.innerHTML = "❤️";
-    heart.style.left = Math.random() * 100 + "vw";
-    document.body.appendChild(heart);
-    setTimeout(() => heart.remove(), 6000);
+  const heart = document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML = "❤️";
+  heart.style.left = Math.random() * 100 + "vw";
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 6000);
 }
 setInterval(createHeart, 300);
 </script>
